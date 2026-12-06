@@ -2,12 +2,27 @@
 
 All-in-one panel for **After Effects**, **Premiere Pro** and **Photoshop** (Windows + macOS).
 
-## Latest version: v2.62.5 (2 Dec 2026)
+## Latest version: v2.62.8 (6 Dec 2026)
 
-**New in v2.62.5**
+**New in v2.62.8**
+- **New:** License: move your license to any computer yourself - one license works on 2 computers at the same time; Settings > License > Remove license from this computer (needs internet) frees that seat right away, then activate the key on the new computer. No email needed
+- **Improved:** License: computers that were activated with an older version are put on record automatically the next time MotionKit starts - nothing to do
+
+**v2.62.7**
+- **Fix:** License: after Settings > License > Remove license from this computer, the same key can be activated again on that computer or on your other computer - switch between your 2 computers as often as you like (before, the second switch said the key was already active on 2 computers)
+- **Fix:** License: MotionKit no longer asks for the license key again after a while - this happened when Windows / macOS answered slowly at start-up or when the computer was renamed
+- **Improved:** Clear license messages: moving to a brand-new computer? Email your key and we free a seat for you
+
+**v2.62.6**
+- **New:** Captions > Style: 53 new caption styles right after the Static styles, with tabs - Trending (30), Real Estate (12), Talking Head (32), Documentary (10). Gradient colours, 3D depth, glowing keywords, a big keyword on its own line, serif and script accents - in After Effects and Premiere Pro
+- **New:** Captions > Generate > Edit & Subtitles > Highlight words: click any word to highlight it before you create the captions; Auto lets the style pick, None removes the highlight from a line - works with every style
+- **New:** Caption styles can now use gradient fills (After Effects: Gradient Ramp), 3D extrude (stacked Drop Shadows), a slight tilt, and keyword lines with their own font, size, glow and entrance
+- **Improved:** 5 new caption fonts: Poppins Light, Medium, Medium Italic, ExtraBold Italic and Russo One (restart After Effects once after updating)
+
+**v2.62.5**
 - **Fix:** After Effects: the red bar "MotionKit scripts could not load in After Effects" that appeared from time to time (mostly AE 2025 / 2026 with other panels installed) is fixed - MotionKit now writes and reads its own data safely, even when another extension changes the shared script engine
 - **Fix:** The panel can read every answer from After Effects, Premiere Pro and Photoshop again, so tools no longer fail silently after another panel was opened
-- **Improved:** New Windows installer (MotionKit-Setup-2.62.5.exe): no admin needed, checks that the Adobe apps are closed, keeps the old version until the new one is fully installed, clears the old panel cache, uninstall from Windows Settings > Apps
+- **Improved:** New Windows installer (MotionKit-Setup-2.62.8.exe): no admin needed, checks that the Adobe apps are closed, keeps the old version until the new one is fully installed, clears the old panel cache, uninstall from Windows Settings > Apps
 - **Improved:** New Mac installer: asks before installing, checks the Adobe apps are closed, safe replace, removes the download quarantine from the panel files and clears the old panel cache
 - **New:** After Effects: Editor Mode > Viral > Pixel - pixel reveal on the selected layers (Scan Glow, Block Noise, Scan Edges), In / Out, at the layer start or the playhead, stagger for many layers (2.60)
 - **New:** After Effects: Quick tab > Text Box rebuilt - 5 one-click styles (Box, Outline, Square, Underline, Bubble), the box follows the layer, every value stays live on the box layer (2.62.1)
@@ -71,7 +86,7 @@ Full list: [CHANGELOG.md](CHANGELOG.md)
 ## How to update (existing buyers)
 1. Open your **Gumroad library**: https://app.gumroad.com/library
 2. Download the new **MotionKit** zip and unzip it
-3. Close After Effects / Premiere Pro / Photoshop and run the installer again (Windows: `MotionKit-Setup-2.62.5.exe`, Mac: right click `MotionKit Installer.app` > Open)
+3. Close After Effects / Premiere Pro / Photoshop and run the installer again (Windows: `MotionKit-Setup-2.62.8.exe`, Mac: right click `MotionKit Installer.app` > Open)
 4. Your settings, presets, license and your own light leaks stay
 
 ## Get MotionKit

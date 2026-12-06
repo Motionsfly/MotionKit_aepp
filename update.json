@@ -1,11 +1,68 @@
 {
-  "latest": "2.62.5",
-  "date": "2026-12-02",
-  "message": "Important fix: no more \"MotionKit scripts could not load in After Effects\". Run the new 2.62.5 installer - license and settings stay.",
+  "latest": "2.62.8",
+  "date": "2026-12-06",
+  "message": "Move your license to any computer yourself (Remove frees the seat) + the license fixes from 2.62.7 and 53 new caption styles from 2.62.6.",
   "critical": true,
-  "critical_text": "This update fixes the red \"MotionKit scripts could not load\" bar in After Effects. Please install it.",
+  "critical_text": "Please update to 2.62.8: you can now move your license to another computer yourself, and it includes the license fixes from 2.62.7.",
   "download": "https://github.com/Motionsfly/MotionKit_aepp/releases/latest",
   "history": [
+    {
+      "version": "2.62.8",
+      "date": "2026-12-06",
+      "title": "Move your license to any computer yourself",
+      "changes": [
+        {
+          "type": "new",
+          "text": "License: move your license to any computer yourself - one license works on 2 computers at the same time; Settings > License > Remove license from this computer (needs internet) frees that seat right away, then activate the key on the new computer. No email needed"
+        },
+        {
+          "type": "improved",
+          "text": "License: computers that were activated with an older version are put on record automatically the next time MotionKit starts - nothing to do"
+        }
+      ]
+    },
+    {
+      "version": "2.62.7",
+      "date": "2026-12-06",
+      "title": "License fixes: switch between your 2 computers, no more asking for the key again",
+      "changes": [
+        {
+          "type": "fix",
+          "text": "License: after Settings > License > Remove license from this computer, the same key can be activated again on that computer or on your other computer - switch between your 2 computers as often as you like (before, the second switch said the key was already active on 2 computers)"
+        },
+        {
+          "type": "fix",
+          "text": "License: MotionKit no longer asks for the license key again after a while - this happened when Windows / macOS answered slowly at start-up or when the computer was renamed"
+        },
+        {
+          "type": "improved",
+          "text": "Clear license messages: moving to a brand-new computer? Email your key and we free a seat for you"
+        }
+      ]
+    },
+    {
+      "version": "2.62.6",
+      "date": "2026-12-03",
+      "title": "53 new caption styles + choose your highlight words",
+      "changes": [
+        {
+          "type": "new",
+          "text": "Captions > Style: 53 new caption styles right after the Static styles, with tabs - Trending (30), Real Estate (12), Talking Head (32), Documentary (10). Gradient colours, 3D depth, glowing keywords, a big keyword on its own line, serif and script accents - in After Effects and Premiere Pro"
+        },
+        {
+          "type": "new",
+          "text": "Captions > Generate > Edit & Subtitles > Highlight words: click any word to highlight it before you create the captions; Auto lets the style pick, None removes the highlight from a line - works with every style"
+        },
+        {
+          "type": "new",
+          "text": "Caption styles can now use gradient fills (After Effects: Gradient Ramp), 3D extrude (stacked Drop Shadows), a slight tilt, and keyword lines with their own font, size, glow and entrance"
+        },
+        {
+          "type": "improved",
+          "text": "5 new caption fonts: Poppins Light, Medium, Medium Italic, ExtraBold Italic and Russo One (restart After Effects once after updating)"
+        }
+      ]
+    },
     {
       "version": "2.62.5",
       "date": "2026-12-02",

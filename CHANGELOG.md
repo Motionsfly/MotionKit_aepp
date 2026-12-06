@@ -2,6 +2,21 @@
 
 Every MotionKit (After Effects + Premiere Pro) release. **Update:** open your [Gumroad library](https://app.gumroad.com/library), download the new zip and run the installer again - settings and license stay.
 
+## v2.62.8 - 2026-12-06 - Move your license to any computer yourself
+- **New:** License: move your license to any computer yourself - one license works on 2 computers at the same time; Settings > License > Remove license from this computer (needs internet) frees that seat right away, then activate the key on the new computer. No email needed
+- **Improved:** License: computers that were activated with an older version are put on record automatically the next time MotionKit starts - nothing to do
+
+## v2.62.7 - 2026-12-06 - License fixes: switch between your 2 computers, no more asking for the key again
+- **Fix:** License: after Settings > License > Remove license from this computer, the same key can be activated again on that computer or on your other computer - switch between your 2 computers as often as you like (before, the second switch said the key was already active on 2 computers)
+- **Fix:** License: MotionKit no longer asks for the license key again after a while - this happened when Windows / macOS answered slowly at start-up or when the computer was renamed
+- **Improved:** Clear license messages: moving to a brand-new computer? Email your key and we free a seat for you
+
+## v2.62.6 - 2026-12-03 - 53 new caption styles + choose your highlight words
+- **New:** Captions > Style: 53 new caption styles right after the Static styles, with tabs - Trending (30), Real Estate (12), Talking Head (32), Documentary (10). Gradient colours, 3D depth, glowing keywords, a big keyword on its own line, serif and script accents - in After Effects and Premiere Pro
+- **New:** Captions > Generate > Edit & Subtitles > Highlight words: click any word to highlight it before you create the captions; Auto lets the style pick, None removes the highlight from a line - works with every style
+- **New:** Caption styles can now use gradient fills (After Effects: Gradient Ramp), 3D extrude (stacked Drop Shadows), a slight tilt, and keyword lines with their own font, size, glow and entrance
+- **Improved:** 5 new caption fonts: Poppins Light, Medium, Medium Italic, ExtraBold Italic and Russo One (restart After Effects once after updating)
+
 ## v2.62.5 - 2026-12-02 - Fix: "scripts could not load" in After Effects + new installers
 - **Fix:** After Effects: the red bar "MotionKit scripts could not load in After Effects" that appeared from time to time (mostly AE 2025 / 2026 with other panels installed) is fixed - MotionKit now writes and reads its own data safely, even when another extension changes the shared script engine
 - **Fix:** The panel can read every answer from After Effects, Premiere Pro and Photoshop again, so tools no longer fail silently after another panel was opened
